@@ -1,0 +1,14 @@
+HNMTN-Q Jailbreak
+Copyright (c) 2026 HNMTN-Q Jailbreak contributors
+
+This product includes software derived from:
+
+ANYAEGW/CVE-2026-98260-amg-an00
+Copyright (c) 2026 amg-root contributors
+Licensed under the MIT License (see exploit/LICENSE.ANYAEGW).
+
+The exploit source also follows public MIT-licensed research from:
+- woshigenm/CVE-2026-98260
+- yoro1836/SamTimer
+
+The Shizuku API is provided by RikkaApps under its own license.
